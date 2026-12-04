@@ -1,6 +1,6 @@
 # Build Journal - 12-Key Custom Macropad
 
-## Total Estimated Time: ~15 Hours
+## Total Estimated Time: ~16.5 Hours
 
 ---
 
