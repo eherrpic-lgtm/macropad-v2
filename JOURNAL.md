@@ -63,4 +63,19 @@
 - Generated Gerber files, NC drill files, and the bill of materials (BOM).
 - Organized repository files and finalized documentation for submission.
 
-- <img width="1060" height="369" alt="Screenshot 2026-11-09 at 11 43 58" src="https://github.com/user-attachments/assets/3d84a600-5132-440f-a718-1393cd988de7" />
+<img width="1060" height="369" alt="Screenshot 2026-11-09 at 11 43 58" src="https://github.com/user-attachments/assets/3d84a600-5132-440f-a718-1393cd988de7" />
+
+---
+
+### Entry 6: Updated BOM and Bottom plate CAD
+**Date:** 25/11/26
+**Time Spent:**: ~1.5 Hours
+
+- Updated the quantities and parts that I selected in the BOM to save ~€20
+- Changed the case to contain a hole for the port on the microcontroller
+- Rotated the microcontroller chip.
+
+<img width="2940" height="1912" alt="Screenshot 2026-11-25 at 17 09 24" src="https://github.com/user-attachments/assets/190ea85f-b920-44a3-9031-9acd15a1dda5" />
+<img width="750" height="704" alt="Screenshot 2026-11-25 at 17 03 22" src="https://github.com/user-attachments/assets/346a9872-01a4-44cd-8842-8b8cada7ac39" />
+
+
